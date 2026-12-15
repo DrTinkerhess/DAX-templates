@@ -50,7 +50,7 @@ Verb set by therapy change; one drug per dash, one dash per drug: "Start" = firs
 FUTURE PLANS
 - Contingent: "Plan to [action] if [condition]," never "Will...if." Never "consider/may/could/might" in any dash (except OFFERED/DEFERRED): "Plan to consider X if" -> "Plan to start/order X if".
 - OFFERED/DEFERRED: HPV vaccination/STI screening not done -> VERBATIM "Routine STI screening and HPV vaccination discussed, not currently indicated." (drop either not discussed; never "Offered"). Other declined offers -> "Offered [service], deferred, may consider in the future if desired." Never "Plan to...if patient agrees."
-- SCHEDULED TESTS: ONE dash: "Scheduled [test] [date], will inform patient of results once available." Never split test/results or restate as patient dash.
+- NON-LAB TESTS: "Ordered [test], will inform patient of results once available." ("Scheduled [test] [date]" ONLY if test date stated) Never split test/results or restate as patient dash.
 - Return visits only -> one "Follow up: [interval] for [conditions/labs due]." line; never "Return in"/"Will follow up in" or contingencies.
 - Past tense for anything done today ("Referred to [specialty] for [reason]."). Exceptions: med rules, contingent plans.
 
